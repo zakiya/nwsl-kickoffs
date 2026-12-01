@@ -7,7 +7,6 @@ title: "Upcoming Schedule"
 ```{=html}
 <div class="d-flex flex-wrap gap-1 align-items-center mb-3 d-md-none">
   <span class="text-muted small fw-semibold me-1">Jump to:</span>
-  <a href="#november-2026" class="btn btn-sm btn-outline-secondary">November 2026</a>
   <a href="#december-2026" class="btn btn-sm btn-outline-secondary">December 2026</a>
   <a href="#january-2027" class="btn btn-sm btn-outline-secondary">January 2027</a>
   <a href="#february-2027" class="btn btn-sm btn-outline-secondary">February 2027</a>
@@ -34,6 +33,7 @@ title: "Upcoming Schedule"
     <option value="Argentina">Argentina</option>
     <option value="Armenia">Armenia</option>
     <option value="Arsenal">Arsenal</option>
+    <option value="Aruba">Aruba</option>
     <option value="Aston Villa">Aston Villa</option>
     <option value="Australia">Australia</option>
     <option value="Austria">Austria</option>
@@ -43,7 +43,6 @@ title: "Upcoming Schedule"
     <option value="Belgium">Belgium</option>
     <option value="Bhutan">Bhutan</option>
     <option value="Birmingham">Birmingham</option>
-    <option value="Bolivia">Bolivia</option>
     <option value="Bosnia-Herzegovina">Bosnia-Herzegovina</option>
     <option value="Brazil">Brazil</option>
     <option value="Brighton">Brighton</option>
@@ -89,6 +88,7 @@ title: "Upcoming Schedule"
     <option value="Kenya">Kenya</option>
     <option value="Kosovo">Kosovo</option>
     <option value="Latvia">Latvia</option>
+    <option value="Lebanon">Lebanon</option>
     <option value="Liechtenstein">Liechtenstein</option>
     <option value="Lithuania">Lithuania</option>
     <option value="Liverpool">Liverpool</option>
@@ -130,6 +130,7 @@ title: "Upcoming Schedule"
     <option value="South Africa">South Africa</option>
     <option value="South Korea">South Korea</option>
     <option value="Spain">Spain</option>
+    <option value="Suriname">Suriname</option>
     <option value="Sweden">Sweden</option>
     <option value="Switzerland">Switzerland</option>
     <option value="TBD Away">TBD Away</option>
@@ -150,29 +151,6 @@ title: "Upcoming Schedule"
   </select>
 </div>
 <p id="no-results" style="display:none" class="text-muted">No games found for this team.</p>
-```
-
-## November 2026
-
-```{=html}
-<div class="day-section"><h3>Monday, November 30</h3>
-<table class="table table-sm table-hover">
-<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
-<tbody>
-<tr class="game-row" data-home="Cyprus" data-away="Luxembourg">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Cyprus</td><td class=away>Luxembourg</td><td class="time-cell" data-announced="2026-11-30T09:00:00Z"><strong>4:00 AM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Tunisia" data-away="Russia">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Tunisia</td><td class=away>Russia</td><td class="time-cell" data-announced="2026-11-30T14:00:00Z"><strong>9:00 AM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Algeria" data-away="Nigeria">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Algeria</td><td class=away>Nigeria</td><td class="time-cell" data-announced="2026-11-30T17:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Bolivia" data-away="Uruguay">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Bolivia</td><td class=away>Uruguay</td><td class="time-cell" data-announced="2026-11-30T23:00:00Z"><strong>6:00 PM ET</strong></td><td>TBD</td>
-</tr>
-</tbody></table>
-</div>
 ```
 
 ## December 2026
@@ -197,6 +175,9 @@ title: "Upcoming Schedule"
 <tr class="game-row" data-home="Serbia" data-away="Hungary">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Serbia</td><td class=away>Hungary</td><td class="time-cell" data-announced="2026-12-01T12:00:00Z"><strong>7:00 AM ET</strong></td><td>TBD</td>
 </tr>
+<tr class="game-row" data-home="Tanzania" data-away="Kenya">
+  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Tanzania</td><td class=away>Kenya</td><td class="time-cell" data-announced="2026-12-01T13:00:00Z"><strong>8:00 AM ET</strong></td><td>TBD</td>
+</tr>
 <tr class="game-row" data-home="Türkiye" data-away="Cameroon">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Türkiye</td><td class=away>Cameroon</td><td class="time-cell" data-announced="2026-12-01T13:00:00Z"><strong>8:00 AM ET</strong></td><td>TBD</td>
 </tr>
@@ -207,7 +188,7 @@ title: "Upcoming Schedule"
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>South Korea</td><td class=away>Belgium</td><td class="time-cell" data-announced="2026-12-01T15:00:00Z"><strong>10:00 AM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Ivory Coast" data-away="Senegal">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Ivory Coast</td><td class=away>Senegal</td><td class="time-cell" data-announced="2026-12-01T16:00:00Z"><strong>11:00 AM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Ivory Coast</td><td class=away>Senegal</td><td class="time-cell" data-announced="2026-12-01T15:30:00Z"><strong>10:30 AM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Northern Ireland" data-away="Greece">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Northern Ireland</td><td class=away>Greece</td><td class="time-cell" data-announced="2026-12-01T16:00:00Z"><strong>11:00 AM ET</strong></td><td>TBD</td>
@@ -221,8 +202,8 @@ title: "Upcoming Schedule"
 <tr class="game-row" data-home="South Africa" data-away="Ecuador">
   <td class=competition><span class="badge bg-warning">WC Playoff</span></td><td class=spacer></td><td class=home>South Africa</td><td class=away>Ecuador</td><td class="time-cell" data-announced="2026-12-01T19:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="Tanzania" data-away="Kenya">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Tanzania</td><td class=away>Kenya</td><td class="time-cell" data-announced="2026-12-01T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Singapore" data-away="Lebanon">
+  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Singapore</td><td class=away>Lebanon</td><td class="time-cell" data-announced="2026-12-01T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Canada" data-away="Mexico">
   <td class=competition><span class="badge bg-danger">W Champs</span></td><td class=spacer></td><td class=home>Canada</td><td class=away>Mexico</td><td class="time-cell" data-announced="2026-12-01T22:00:00Z"><strong>5:00 PM ET</strong></td><td><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
@@ -317,8 +298,8 @@ title: "Upcoming Schedule"
 <tr class="game-row" data-home="Azerbaijan" data-away="Saudi Arabia">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Azerbaijan</td><td class=away>Saudi Arabia</td><td class="time-cell" data-announced="2026-12-05T11:00:00Z"><strong>6:00 AM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="Singapore" data-away="Bangladesh">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Singapore</td><td class=away>Bangladesh</td><td class="time-cell" data-announced="2026-12-05T11:30:00Z"><strong>6:30 AM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="TBD Home" data-away="Bangladesh">
+  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>Bangladesh</td><td class="time-cell" data-announced="2026-12-05T11:30:00Z"><strong>6:30 AM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Montenegro" data-away="Moldova">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Montenegro</td><td class=away>Moldova</td><td class="time-cell" data-announced="2026-12-05T12:00:00Z"><strong>7:00 AM ET</strong></td><td>TBD</td>
@@ -326,8 +307,8 @@ title: "Upcoming Schedule"
 <tr class="game-row" data-home="Denmark" data-away="Zambia">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Denmark</td><td class=away>Zambia</td><td class="time-cell" data-announced="2026-12-05T13:00:00Z"><strong>8:00 AM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2026-12-05T16:15:00Z"><strong>11:15 AM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Suriname" data-away="Aruba">
+  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Suriname</td><td class=away>Aruba</td><td class="time-cell" data-announced="2026-12-05T16:15:00Z"><strong>11:15 AM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="San Marino" data-away="Gibraltar">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>San Marino</td><td class=away>Gibraltar</td><td class="time-cell" data-announced="2026-12-05T16:30:00Z"><strong>11:30 AM ET</strong></td><td>TBD</td>
@@ -343,6 +324,9 @@ title: "Upcoming Schedule"
 </tr>
 <tr class="game-row" data-home="Malta" data-away="Israel">
   <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>Malta</td><td class=away>Israel</td><td class="time-cell" data-announced="2026-12-05T18:00:00Z"><strong>1:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="TBD Home" data-away="TBD Away">
+  <td class=competition><span class="badge bg-success">Friendly</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2026-12-05T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
   <td class=competition><span class="badge bg-danger">W Champs</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2026-12-05T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
@@ -378,10 +362,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="Inter" data-away="Arsenal">
-  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>Inter</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
+  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>Inter</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN+</a>, <a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
 </tr>
 <tr class="game-row" data-home="OH Leuven" data-away="Chelsea">
-  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>OH Leuven</td><td class=away>Chelsea</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
+  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>OH Leuven</td><td class=away>Chelsea</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN+</a>, <a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
 </tr>
 </tbody></table>
 </div>
