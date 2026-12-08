@@ -353,6 +353,9 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
+<tr class="game-row" data-home="England" data-away="France">
+  <td class=competition><span class="badge bg-primary">UWNL</span></td><td class=spacer></td><td class=home>England</td><td class=away>France</td><td class="time-cell" data-announced="2027-03-06T12:30:00Z"><strong>7:30 AM ET</strong></td><td>TBD</td>
+</tr>
 <tr class="game-row" data-home="Albania" data-away="Serbia">
   <td class=competition><span class="badge bg-primary">UWNL</span></td><td class=spacer></td><td class=home>Albania</td><td class=away>Serbia</td><td class="time-cell" data-announced="2027-03-06T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
@@ -373,9 +376,6 @@ title: "Upcoming Schedule"
 </tr>
 <tr class="game-row" data-home="Czechia" data-away="Ukraine">
   <td class=competition><span class="badge bg-primary">UWNL</span></td><td class=spacer></td><td class=home>Czechia</td><td class=away>Ukraine</td><td class="time-cell" data-announced="2027-03-06T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="England" data-away="France">
-  <td class=competition><span class="badge bg-primary">UWNL</span></td><td class=spacer></td><td class=home>England</td><td class=away>France</td><td class="time-cell" data-announced="2027-03-06T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Georgia" data-away="Azerbaijan">
   <td class=competition><span class="badge bg-primary">UWNL</span></td><td class=spacer></td><td class=home>Georgia</td><td class=away>Azerbaijan</td><td class="time-cell" data-announced="2027-03-06T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
