@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "watch.html",
+    "href": "watch.html",
+    "title": "How to Watch",
+    "section": "",
+    "text": "NWSL+ streams live NWSL games, match recaps, and highlights. It’s free online, and on the NWSL+ app on Apple TV, Fire TV, and Roku."
+  },
+  {
+    "objectID": "watch.html#nwsl",
+    "href": "watch.html#nwsl",
+    "title": "How to Watch",
+    "section": "",
+    "text": "NWSL+ streams live NWSL games, match recaps, and highlights. It’s free online, and on the NWSL+ app on Apple TV, Fire TV, and Roku."
+  },
+  {
+    "objectID": "watch.html#cbs",
+    "href": "watch.html#cbs",
+    "title": "How to Watch",
+    "section": "CBS",
+    "text": "CBS\nCBS games can be watched on your local CBS affiliate (over-the-air or via cable/satellite). Streaming on Paramount+ is only available on the Paramount+ with SHOWTIME (Premium) plan. The cheaper Paramount+ Essentials plan does not include live local CBS streams.No matches are streaming-only on Paramount+. This is a change from prior seasons."
+  },
+  {
+    "objectID": "watch.html#cbs-sports-network-cbssn",
+    "href": "watch.html#cbs-sports-network-cbssn",
+    "title": "How to Watch",
+    "section": "CBS Sports Network (CBSSN)",
+    "text": "CBS Sports Network (CBSSN)\nYou typically need cable or streaming subscription to watch CBSSN. You can search for TV Providers by zipcode at the CBS Sports Network website."
+  },
+  {
+    "objectID": "watch.html#victory",
+    "href": "watch.html#victory",
+    "title": "How to Watch",
+    "section": "Victory+",
+    "text": "Victory+\nVictory+ is the newest streaming partner of the NWSL. It’s a free for live streaming and on-demand sports entertainment across major platforms.\nAfter you’ve created a Victory+ account, you can download the Victory+ app on your smart TV and pair your account.\nNational Women’s Soccer League’s Victory+ FAQ site."
+  },
+  {
+    "objectID": "watch.html#arsenal-and-chelsea",
+    "href": "watch.html#arsenal-and-chelsea",
+    "title": "How to Watch",
+    "section": "Arsenal and Chelsea",
+    "text": "Arsenal and Chelsea\nArsenal and Chelsea appear here for their WSL, UEFA Women’s Champions League, and English domestic cup fixtures. Most of these kick off in the late morning ET — use the GMT button on the schedule pages to see the local UK kickoff time.\nWSL and Champions League matches are listed on Paramount+, with some also on CBS Sports Network, ESPN+, or ESPN Deportes. The Stream column on each match row links to whichever service ESPN lists for that fixture.\nFA Cup and League Cup ties often show TBD — those rounds are frequently scheduled before a US broadcaster is announced, and the listing fills in once ESPN publishes one."
+  },
+  {
     "objectID": "schedule.html",
     "href": "schedule.html",
     "title": "Upcoming Schedule",
@@ -53,49 +95,14 @@
     "href": "schedule.html#june-2027",
     "title": "Upcoming Schedule",
     "section": "June 2027",
-    "text": "June 2027\nFriday, June 11\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nUWNL\n\nAndorra\nFaroe Islands\n2:00 PM ET\nTBD\n\n\nUWNL\n\nAzerbaijan\nLatvia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBelarus\nPoland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBelgium\nAlbania\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBulgaria\nGibraltar\n2:00 PM ET\nTBD\n\n\nUWNL\n\nCroatia\nSlovakia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nDenmark\nIceland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nEstonia\nBosnia-Herzegovina\n2:00 PM ET\nTBD\n\n\nUWNL\n\nFrance\nEngland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nGeorgia\nLiechtenstein\n2:00 PM ET\nTBD\n\n\nUWNL\n\nKosovo\nHungary\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLithuania\nGreece\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLuxembourg\nSan Marino\n2:00 PM ET\nTBD\n\n\nUWNL\n\nMoldova\nCyprus\n2:00 PM ET\nTBD\n\n\nUWNL\n\nMontenegro\nKazakhstan\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNorth Macedonia\nIsrael\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNorthern Ireland\nFinland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nPortugal\nAustria\n2:00 PM ET\nTBD\n\n\nUWNL\n\nRepublic of Ireland\nSpain\n2:00 PM ET\nTBD\n\n\nUWNL\n\nRomania\nSerbia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nScotland\nGermany\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSweden\nNetherlands\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSwitzerland\nNorway\n2:00 PM ET\nTBD\n\n\nUWNL\n\nTürkiye\nSlovenia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nUkraine\nCzechia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nWales\nItaly\n2:00 PM ET\nTBD\n\n\n\n\n\nTuesday, June 15\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nUWNL\n\nAndorra\nIsrael\n2:00 PM ET\nTBD\n\n\nUWNL\n\nArmenia\nMontenegro\n2:00 PM ET\nTBD\n\n\nUWNL\n\nAustria\nFrance\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBelgium\nSerbia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nEngland\nPortugal\n2:00 PM ET\nTBD\n\n\nUWNL\n\nEstonia\nLuxembourg\n2:00 PM ET\nTBD\n\n\nUWNL\n\nFaroe Islands\nNorth Macedonia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nFinland\nBelarus\n2:00 PM ET\nTBD\n\n\nUWNL\n\nGermany\nSweden\n2:00 PM ET\nTBD\n\n\nUWNL\n\nGibraltar\nCroatia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nIceland\nWales\n2:00 PM ET\nTBD\n\n\nUWNL\n\nItaly\nDenmark\n2:00 PM ET\nTBD\n\n\nUWNL\n\nKosovo\nTürkiye\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLatvia\nGeorgia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLiechtenstein\nAzerbaijan\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLithuania\nCzechia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nMalta\nMoldova\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNetherlands\nScotland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNorway\nRepublic of Ireland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nPoland\nNorthern Ireland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nRomania\nAlbania\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSan Marino\nBosnia-Herzegovina\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSlovakia\nBulgaria\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSlovenia\nHungary\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSpain\nSwitzerland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nUkraine\nGreece\n2:00 PM ET\nTBD"
+    "text": "June 2027\nFriday, June 11\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nUWNL\n\nAndorra\nFaroe Islands\n2:00 PM ET\nTBD\n\n\nUWNL\n\nAzerbaijan\nLatvia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBelarus\nPoland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBelgium\nAlbania\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBulgaria\nGibraltar\n2:00 PM ET\nTBD\n\n\nUWNL\n\nCroatia\nSlovakia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nDenmark\nIceland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nEstonia\nBosnia-Herzegovina\n2:00 PM ET\nTBD\n\n\nUWNL\n\nFrance\nEngland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nGeorgia\nLiechtenstein\n2:00 PM ET\nTBD\n\n\nUWNL\n\nKosovo\nHungary\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLithuania\nGreece\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLuxembourg\nSan Marino\n2:00 PM ET\nTBD\n\n\nUWNL\n\nMoldova\nCyprus\n2:00 PM ET\nTBD\n\n\nUWNL\n\nMontenegro\nKazakhstan\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNorth Macedonia\nIsrael\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNorthern Ireland\nFinland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nPortugal\nAustria\n2:00 PM ET\nTBD\n\n\nUWNL\n\nRepublic of Ireland\nSpain\n2:00 PM ET\nTBD\n\n\nUWNL\n\nRomania\nSerbia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nScotland\nGermany\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSweden\nNetherlands\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSwitzerland\nNorway\n2:00 PM ET\nTBD\n\n\nUWNL\n\nTürkiye\nSlovenia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nUkraine\nCzechia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nWales\nItaly\n2:00 PM ET\nTBD\n\n\n\n\n\nTuesday, June 15\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nUWNL\n\nAndorra\nIsrael\n2:00 PM ET\nTBD\n\n\nUWNL\n\nArmenia\nMontenegro\n2:00 PM ET\nTBD\n\n\nUWNL\n\nAustria\nFrance\n2:00 PM ET\nTBD\n\n\nUWNL\n\nBelgium\nSerbia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nEngland\nPortugal\n2:00 PM ET\nTBD\n\n\nUWNL\n\nEstonia\nLuxembourg\n2:00 PM ET\nTBD\n\n\nUWNL\n\nFaroe Islands\nNorth Macedonia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nFinland\nBelarus\n2:00 PM ET\nTBD\n\n\nUWNL\n\nGermany\nSweden\n2:00 PM ET\nTBD\n\n\nUWNL\n\nGibraltar\nCroatia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nIceland\nWales\n2:00 PM ET\nTBD\n\n\nUWNL\n\nItaly\nDenmark\n2:00 PM ET\nTBD\n\n\nUWNL\n\nKosovo\nTürkiye\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLatvia\nGeorgia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLiechtenstein\nAzerbaijan\n2:00 PM ET\nTBD\n\n\nUWNL\n\nLithuania\nCzechia\n2:00 PM ET\nTBD\n\n\nUWNL\n\nMalta\nMoldova\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNetherlands\nScotland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nNorway\nRepublic of Ireland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nPoland\nNorthern Ireland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nRomania\nAlbania\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSan Marino\nBosnia-Herzegovina\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSlovakia\nBulgaria\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSlovenia\nHungary\n2:00 PM ET\nTBD\n\n\nUWNL\n\nSpain\nSwitzerland\n2:00 PM ET\nTBD\n\n\nUWNL\n\nUkraine\nGreece\n2:00 PM ET\nTBD\n\n\n\n\n\nThursday, June 24\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nBrazil\nNew Zealand\n2:00 PM ET\nTBD\n\n\n\n\n\nFriday, June 25\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nColombia\nDenmark\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nEngland\nMorocco\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nNorth Korea\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nSaturday, June 26\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nCanada\nChina\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nItaly\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nMalawi\nArgentina\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nSpain\nAustralia\n2:00 PM ET\nTBD\n\n\n\n\n\nSunday, June 27\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nCameroon\nJamaica\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nFrance\nIceland\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nGermany\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nSouth Korea\nNorway\n2:00 PM ET\nTBD\n\n\n\n\n\nMonday, June 28\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nJapan\nMexico\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nNetherlands\nAlgeria\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nUnited States\nPhilippines\n2:00 PM ET\nTBD\n\n\n\n\n\nTuesday, June 29\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nBrazil\nNorth Korea\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nRepublic of Ireland\nSweden\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nNew Zealand\n2:00 PM ET\nTBD\n\n\n\n\n\nWednesday, June 30\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nDenmark\nMorocco\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nEngland\nColombia\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nSpain\nMalawi\n2:00 PM ET\nTBD"
   },
   {
-    "objectID": "watch.html",
-    "href": "watch.html",
-    "title": "How to Watch",
-    "section": "",
-    "text": "NWSL+ streams live NWSL games, match recaps, and highlights. It’s free online, and on the NWSL+ app on Apple TV, Fire TV, and Roku."
-  },
-  {
-    "objectID": "watch.html#nwsl",
-    "href": "watch.html#nwsl",
-    "title": "How to Watch",
-    "section": "",
-    "text": "NWSL+ streams live NWSL games, match recaps, and highlights. It’s free online, and on the NWSL+ app on Apple TV, Fire TV, and Roku."
-  },
-  {
-    "objectID": "watch.html#cbs",
-    "href": "watch.html#cbs",
-    "title": "How to Watch",
-    "section": "CBS",
-    "text": "CBS\nCBS games can be watched on your local CBS affiliate (over-the-air or via cable/satellite). Streaming on Paramount+ is only available on the Paramount+ with SHOWTIME (Premium) plan. The cheaper Paramount+ Essentials plan does not include live local CBS streams.No matches are streaming-only on Paramount+. This is a change from prior seasons."
-  },
-  {
-    "objectID": "watch.html#cbs-sports-network-cbssn",
-    "href": "watch.html#cbs-sports-network-cbssn",
-    "title": "How to Watch",
-    "section": "CBS Sports Network (CBSSN)",
-    "text": "CBS Sports Network (CBSSN)\nYou typically need cable or streaming subscription to watch CBSSN. You can search for TV Providers by zipcode at the CBS Sports Network website."
-  },
-  {
-    "objectID": "watch.html#victory",
-    "href": "watch.html#victory",
-    "title": "How to Watch",
-    "section": "Victory+",
-    "text": "Victory+\nVictory+ is the newest streaming partner of the NWSL. It’s a free for live streaming and on-demand sports entertainment across major platforms.\nAfter you’ve created a Victory+ account, you can download the Victory+ app on your smart TV and pair your account.\nNational Women’s Soccer League’s Victory+ FAQ site."
-  },
-  {
-    "objectID": "watch.html#arsenal-and-chelsea",
-    "href": "watch.html#arsenal-and-chelsea",
-    "title": "How to Watch",
-    "section": "Arsenal and Chelsea",
-    "text": "Arsenal and Chelsea\nArsenal and Chelsea appear here for their WSL, UEFA Women’s Champions League, and English domestic cup fixtures. Most of these kick off in the late morning ET — use the GMT button on the schedule pages to see the local UK kickoff time.\nWSL and Champions League matches are listed on Paramount+, with some also on CBS Sports Network, ESPN+, or ESPN Deportes. The Stream column on each match row links to whichever service ESPN lists for that fixture.\nFA Cup and League Cup ties often show TBD — those rounds are frequently scheduled before a US broadcaster is announced, and the listing fills in once ESPN publishes one."
+    "objectID": "schedule.html#july-2027",
+    "href": "schedule.html#july-2027",
+    "title": "Upcoming Schedule",
+    "section": "July 2027",
+    "text": "July 2027\nThursday, July 1\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nArgentina\nAustralia\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nCanada\nItaly\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nChina\n2:00 PM ET\nTBD\n\n\n\n\n\nFriday, July 2\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nFrance\nCameroon\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nGermany\nSouth Korea\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nNorway\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nSaturday, July 3\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nAlgeria\nMexico\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nJamaica\nIceland\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nJapan\nNetherlands\n2:00 PM ET\nTBD\n\n\n\n\n\nSunday, July 4\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nNew Zealand\nNorth Korea\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nSweden\nPhilippines\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nBrazil\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nUnited States\nRepublic of Ireland\n2:00 PM ET\nTBD\n\n\n\n\n\nMonday, July 5\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nArgentina\nSpain\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nAustralia\nMalawi\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nDenmark\nEngland\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nMorocco\nColombia\n2:00 PM ET\nTBD\n\n\n\n\n\nTuesday, July 6\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nChina\nItaly\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nCanada\n2:00 PM ET\nTBD\n\n\n\n\n\nWednesday, July 7\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nIceland\nCameroon\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nJamaica\nFrance\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nNorway\nGermany\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nSouth Korea\n2:00 PM ET\nTBD\n\n\n\n\n\nThursday, July 8\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nAlgeria\nJapan\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nMexico\nNetherlands\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nPhilippines\nRepublic of Ireland\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nSweden\nUnited States\n2:00 PM ET\nTBD\n\n\n\n\n\nSaturday, July 10\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nSunday, July 11\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nMonday, July 12\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nTuesday, July 13\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nFriday, July 16\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nSaturday, July 17\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nTuesday, July 20\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nWednesday, July 21\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nSaturday, July 24\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD\n\n\n\n\n\nSunday, July 25\n\n\n\n\nCompetition\n\nHome\nAway\nAnnounced/Approx. Kickoff Time\nStream\n\n\n\n\nWorld Cup\n\nTBD Home\nTBD Away\n2:00 PM ET\nTBD"
   },
   {
     "objectID": "index.html",
