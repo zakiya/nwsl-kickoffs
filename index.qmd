@@ -15,18 +15,6 @@ title: "Kickoff Times and Streaming Info"
 
 ## December
 
-### Friday, December 11
-
-```{=html}
-<table class="table">
-<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
-<tbody>
-<tr>
-  <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Everton</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-11T19:00:00Z"><strong>2:00 PM ET</strong></td><td class=stream><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
-</tr>
-</tbody></table>
-```
-
 ### Saturday, December 12
 
 ```{=html}
@@ -50,6 +38,18 @@ title: "Kickoff Times and Streaming Info"
 </tr>
 <tr>
   <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>OH Leuven</td><td class=away>Chelsea</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td class=stream><a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN+</a>, <a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
+</tr>
+</tbody></table>
+```
+
+### Saturday, December 19
+
+```{=html}
+<table class="table">
+<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
+<tbody>
+<tr>
+  <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Brighton</td><td class=away>Chelsea</td><td class="time-cell" data-announced="2026-12-19T12:45:00Z"><strong>7:45 AM ET</strong></td><td class=stream><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
 </tr>
 </tbody></table>
 ```

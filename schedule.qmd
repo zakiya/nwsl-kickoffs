@@ -129,15 +129,6 @@ title: "Upcoming Schedule"
 ## December 2026
 
 ```{=html}
-<div class="day-section"><h3>Friday, December 11</h3>
-<table class="table table-sm table-hover">
-<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
-<tbody>
-<tr class="game-row" data-home="Everton" data-away="Arsenal">
-  <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Everton</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-11T19:00:00Z"><strong>2:00 PM ET</strong></td><td><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
-</tr>
-</tbody></table>
-</div>
 <div class="day-section"><h3>Saturday, December 12</h3>
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
@@ -923,7 +914,7 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="Brazil" data-away="New Zealand">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Brazil</td><td class=away>New Zealand</td><td class="time-cell" data-announced="2027-06-24T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Brazil</td><td class=away>New Zealand</td><td class="time-cell" data-announced="2027-06-24T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -932,13 +923,13 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="Colombia" data-away="Denmark">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Colombia</td><td class=away>Denmark</td><td class="time-cell" data-announced="2027-06-25T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Colombia</td><td class=away>Denmark</td><td class="time-cell" data-announced="2027-06-25T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="England" data-away="Morocco">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>England</td><td class=away>Morocco</td><td class="time-cell" data-announced="2027-06-25T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>England</td><td class=away>Morocco</td><td class="time-cell" data-announced="2027-06-25T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="North Korea" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>North Korea</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-06-25T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>North Korea</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-06-25T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -946,17 +937,17 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Canada" data-away="China">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Canada</td><td class=away>China</td><td class="time-cell" data-announced="2027-06-26T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
 <tr class="game-row" data-home="Italy" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Italy</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-06-26T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Malawi" data-away="Argentina">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Malawi</td><td class=away>Argentina</td><td class="time-cell" data-announced="2027-06-26T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Italy</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-06-26T15:30:00Z"><strong>11:30 AM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Spain" data-away="Australia">
   <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Spain</td><td class=away>Australia</td><td class="time-cell" data-announced="2027-06-26T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="Malawi" data-away="Argentina">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Malawi</td><td class=away>Argentina</td><td class="time-cell" data-announced="2027-06-26T21:00:00Z"><strong>5:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="Canada" data-away="China">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Canada</td><td class=away>China</td><td class="time-cell" data-announced="2027-06-27T00:00:00Z"><strong>8:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -964,17 +955,17 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Cameroon" data-away="Jamaica">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Cameroon</td><td class=away>Jamaica</td><td class="time-cell" data-announced="2027-06-27T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Germany" data-away="TBD Away">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Germany</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-06-27T15:30:00Z"><strong>11:30 AM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="France" data-away="Iceland">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>France</td><td class=away>Iceland</td><td class="time-cell" data-announced="2027-06-27T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>France</td><td class=away>Iceland</td><td class="time-cell" data-announced="2027-06-27T18:30:00Z"><strong>2:30 PM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="Germany" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Germany</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-06-27T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Cameroon" data-away="Jamaica">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Cameroon</td><td class=away>Jamaica</td><td class="time-cell" data-announced="2027-06-27T21:00:00Z"><strong>5:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="South Korea" data-away="Norway">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>South Korea</td><td class=away>Norway</td><td class="time-cell" data-announced="2027-06-27T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>South Korea</td><td class=away>Norway</td><td class="time-cell" data-announced="2027-06-28T00:00:00Z"><strong>8:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -982,14 +973,14 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Japan" data-away="Mexico">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Japan</td><td class=away>Mexico</td><td class="time-cell" data-announced="2027-06-28T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
 <tr class="game-row" data-home="Netherlands" data-away="Algeria">
   <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Netherlands</td><td class=away>Algeria</td><td class="time-cell" data-announced="2027-06-28T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
 </tr>
+<tr class="game-row" data-home="Japan" data-away="Mexico">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Japan</td><td class=away>Mexico</td><td class="time-cell" data-announced="2027-06-28T21:00:00Z"><strong>5:00 PM ET</strong></td><td>TBD</td>
+</tr>
 <tr class="game-row" data-home="United States" data-away="Philippines">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>United States</td><td class=away>Philippines</td><td class="time-cell" data-announced="2027-06-28T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>United States</td><td class=away>Philippines</td><td class="time-cell" data-announced="2027-06-29T00:00:00Z"><strong>8:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -997,14 +988,14 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Brazil" data-away="North Korea">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Brazil</td><td class=away>North Korea</td><td class="time-cell" data-announced="2027-06-29T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="TBD Home" data-away="New Zealand">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>New Zealand</td><td class="time-cell" data-announced="2027-06-29T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Republic of Ireland" data-away="Sweden">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Republic of Ireland</td><td class=away>Sweden</td><td class="time-cell" data-announced="2027-06-29T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Republic of Ireland</td><td class=away>Sweden</td><td class="time-cell" data-announced="2027-06-29T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="TBD Home" data-away="New Zealand">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>New Zealand</td><td class="time-cell" data-announced="2027-06-29T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Brazil" data-away="North Korea">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Brazil</td><td class=away>North Korea</td><td class="time-cell" data-announced="2027-06-29T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1016,10 +1007,10 @@ title: "Upcoming Schedule"
   <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Denmark</td><td class=away>Morocco</td><td class="time-cell" data-announced="2027-06-30T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="England" data-away="Colombia">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>England</td><td class=away>Colombia</td><td class="time-cell" data-announced="2027-06-30T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>England</td><td class=away>Colombia</td><td class="time-cell" data-announced="2027-06-30T21:00:00Z"><strong>5:00 PM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="Spain" data-away="Malawi">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Spain</td><td class=away>Malawi</td><td class="time-cell" data-announced="2027-06-30T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Argentina" data-away="Australia">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Argentina</td><td class=away>Australia</td><td class="time-cell" data-announced="2027-07-01T00:00:00Z"><strong>8:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1032,14 +1023,14 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Argentina" data-away="Australia">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Argentina</td><td class=away>Australia</td><td class="time-cell" data-announced="2027-07-01T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Spain" data-away="Malawi">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Spain</td><td class=away>Malawi</td><td class="time-cell" data-announced="2027-07-01T17:00:00Z"><strong>1:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Canada" data-away="Italy">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Canada</td><td class=away>Italy</td><td class="time-cell" data-announced="2027-07-01T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Canada</td><td class=away>Italy</td><td class="time-cell" data-announced="2027-07-01T20:00:00Z"><strong>4:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="China">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>China</td><td class="time-cell" data-announced="2027-07-01T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>China</td><td class="time-cell" data-announced="2027-07-01T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1047,14 +1038,14 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="France" data-away="Cameroon">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>France</td><td class=away>Cameroon</td><td class="time-cell" data-announced="2027-07-02T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="Jamaica" data-away="Iceland">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Jamaica</td><td class=away>Iceland</td><td class="time-cell" data-announced="2027-07-02T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Germany" data-away="South Korea">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Germany</td><td class=away>South Korea</td><td class="time-cell" data-announced="2027-07-02T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Germany</td><td class=away>South Korea</td><td class="time-cell" data-announced="2027-07-02T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Norway" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Norway</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-02T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Norway</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-02T22:00:00Z"><strong>6:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1063,13 +1054,13 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="Algeria" data-away="Mexico">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Algeria</td><td class=away>Mexico</td><td class="time-cell" data-announced="2027-07-03T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Algeria</td><td class=away>Mexico</td><td class="time-cell" data-announced="2027-07-03T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
-<tr class="game-row" data-home="Jamaica" data-away="Iceland">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Jamaica</td><td class=away>Iceland</td><td class="time-cell" data-announced="2027-07-03T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+<tr class="game-row" data-home="France" data-away="Cameroon">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>France</td><td class=away>Cameroon</td><td class="time-cell" data-announced="2027-07-03T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Japan" data-away="Netherlands">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Japan</td><td class=away>Netherlands</td><td class="time-cell" data-announced="2027-07-03T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Japan</td><td class=away>Netherlands</td><td class="time-cell" data-announced="2027-07-03T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1077,17 +1068,17 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="New Zealand" data-away="North Korea">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>New Zealand</td><td class=away>North Korea</td><td class="time-cell" data-announced="2027-07-04T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
 <tr class="game-row" data-home="Sweden" data-away="Philippines">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Sweden</td><td class=away>Philippines</td><td class="time-cell" data-announced="2027-07-04T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="TBD Home" data-away="Brazil">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>Brazil</td><td class="time-cell" data-announced="2027-07-04T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Sweden</td><td class=away>Philippines</td><td class="time-cell" data-announced="2027-07-04T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="United States" data-away="Republic of Ireland">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>United States</td><td class=away>Republic of Ireland</td><td class="time-cell" data-announced="2027-07-04T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>United States</td><td class=away>Republic of Ireland</td><td class="time-cell" data-announced="2027-07-04T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="New Zealand" data-away="North Korea">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>New Zealand</td><td class=away>North Korea</td><td class="time-cell" data-announced="2027-07-04T22:00:00Z"><strong>6:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="TBD Home" data-away="Brazil">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>Brazil</td><td class="time-cell" data-announced="2027-07-04T22:00:00Z"><strong>6:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1095,17 +1086,17 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Argentina" data-away="Spain">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Argentina</td><td class=away>Spain</td><td class="time-cell" data-announced="2027-07-05T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Australia" data-away="Malawi">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Australia</td><td class=away>Malawi</td><td class="time-cell" data-announced="2027-07-05T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
 <tr class="game-row" data-home="Denmark" data-away="England">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Denmark</td><td class=away>England</td><td class="time-cell" data-announced="2027-07-05T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Denmark</td><td class=away>England</td><td class="time-cell" data-announced="2027-07-05T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Morocco" data-away="Colombia">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Morocco</td><td class=away>Colombia</td><td class="time-cell" data-announced="2027-07-05T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Morocco</td><td class=away>Colombia</td><td class="time-cell" data-announced="2027-07-05T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="Argentina" data-away="Spain">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Argentina</td><td class=away>Spain</td><td class="time-cell" data-announced="2027-07-05T22:00:00Z"><strong>6:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="Australia" data-away="Malawi">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Australia</td><td class=away>Malawi</td><td class="time-cell" data-announced="2027-07-05T22:00:00Z"><strong>6:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1114,10 +1105,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="China" data-away="Italy">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>China</td><td class=away>Italy</td><td class="time-cell" data-announced="2027-07-06T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>China</td><td class=away>Italy</td><td class="time-cell" data-announced="2027-07-06T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="Canada">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>Canada</td><td class="time-cell" data-announced="2027-07-06T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>Canada</td><td class="time-cell" data-announced="2027-07-06T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1125,17 +1116,17 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
-<tr class="game-row" data-home="Iceland" data-away="Cameroon">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Iceland</td><td class=away>Cameroon</td><td class="time-cell" data-announced="2027-07-07T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Jamaica" data-away="France">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Jamaica</td><td class=away>France</td><td class="time-cell" data-announced="2027-07-07T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
-</tr>
 <tr class="game-row" data-home="Norway" data-away="Germany">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Norway</td><td class=away>Germany</td><td class="time-cell" data-announced="2027-07-07T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Norway</td><td class=away>Germany</td><td class="time-cell" data-announced="2027-07-07T17:00:00Z"><strong>1:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="South Korea">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>South Korea</td><td class="time-cell" data-announced="2027-07-07T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>South Korea</td><td class="time-cell" data-announced="2027-07-07T17:00:00Z"><strong>1:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="Iceland" data-away="Cameroon">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Iceland</td><td class=away>Cameroon</td><td class="time-cell" data-announced="2027-07-07T20:00:00Z"><strong>4:00 PM ET</strong></td><td>TBD</td>
+</tr>
+<tr class="game-row" data-home="Jamaica" data-away="France">
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Jamaica</td><td class=away>France</td><td class="time-cell" data-announced="2027-07-07T20:00:00Z"><strong>4:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1144,16 +1135,16 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="Algeria" data-away="Japan">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Algeria</td><td class=away>Japan</td><td class="time-cell" data-announced="2027-07-08T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Algeria</td><td class=away>Japan</td><td class="time-cell" data-announced="2027-07-08T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Mexico" data-away="Netherlands">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Mexico</td><td class=away>Netherlands</td><td class="time-cell" data-announced="2027-07-08T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Mexico</td><td class=away>Netherlands</td><td class="time-cell" data-announced="2027-07-08T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Philippines" data-away="Republic of Ireland">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Philippines</td><td class=away>Republic of Ireland</td><td class="time-cell" data-announced="2027-07-08T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Philippines</td><td class=away>Republic of Ireland</td><td class="time-cell" data-announced="2027-07-09T00:00:00Z"><strong>8:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="Sweden" data-away="United States">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Sweden</td><td class=away>United States</td><td class="time-cell" data-announced="2027-07-08T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>Sweden</td><td class=away>United States</td><td class="time-cell" data-announced="2027-07-09T00:00:00Z"><strong>8:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1162,10 +1153,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-10T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-10T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-10T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-10T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1174,10 +1165,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-11T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-11T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-11T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-11T20:00:00Z"><strong>4:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1186,10 +1177,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-12T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-12T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-12T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-12T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1198,10 +1189,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-13T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-13T17:00:00Z"><strong>1:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-13T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-13T21:00:00Z"><strong>5:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1210,10 +1201,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-16T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-16T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-16T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-16T23:00:00Z"><strong>7:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1222,10 +1213,10 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-17T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-17T16:00:00Z"><strong>12:00 PM ET</strong></td><td>TBD</td>
 </tr>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-17T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-17T20:00:00Z"><strong>4:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1234,7 +1225,7 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-20T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-20T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1243,7 +1234,7 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-21T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-21T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1252,7 +1243,7 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-24T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-24T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
@@ -1261,7 +1252,7 @@ title: "Upcoming Schedule"
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="TBD Home" data-away="TBD Away">
-  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-25T18:00:00Z"><strong>2:00 PM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-warning">World Cup</span></td><td class=spacer></td><td class=home>TBD Home</td><td class=away>TBD Away</td><td class="time-cell" data-announced="2027-07-25T19:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
