@@ -15,18 +15,6 @@ title: "Kickoff Times and Streaming Info"
 
 ## December
 
-### Saturday, December 12
-
-```{=html}
-<table class="table">
-<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
-<tbody>
-<tr>
-  <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Chelsea</td><td class=away>London City</td><td class="time-cell" data-announced="2026-12-12T12:45:00Z"><strong>7:45 AM ET</strong></td><td class=stream><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
-</tr>
-</tbody></table>
-```
-
 ### Wednesday, December 16
 
 ```{=html}
@@ -50,6 +38,18 @@ title: "Kickoff Times and Streaming Info"
 <tbody>
 <tr>
   <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Brighton</td><td class=away>Chelsea</td><td class="time-cell" data-announced="2026-12-19T12:45:00Z"><strong>7:45 AM ET</strong></td><td class=stream><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
+</tr>
+</tbody></table>
+```
+
+### Sunday, December 20
+
+```{=html}
+<table class="table">
+<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
+<tbody>
+<tr>
+  <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Charlton</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-20T12:00:00Z"><strong>7:00 AM ET</strong></td><td class=stream><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
 </tr>
 </tbody></table>
 ```
