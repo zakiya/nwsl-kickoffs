@@ -77,7 +77,6 @@ title: "Upcoming Schedule"
     <option value="Houston">Houston</option>
     <option value="Hungary">Hungary</option>
     <option value="Iceland">Iceland</option>
-    <option value="Inter">Inter</option>
     <option value="Israel">Israel</option>
     <option value="Italy">Italy</option>
     <option value="Jamaica">Jamaica</option>
@@ -109,7 +108,6 @@ title: "Upcoming Schedule"
     <option value="North Macedonia">North Macedonia</option>
     <option value="Northern Ireland">Northern Ireland</option>
     <option value="Norway">Norway</option>
-    <option value="OH Leuven">OH Leuven</option>
     <option value="Orlando">Orlando</option>
     <option value="Panama">Panama</option>
     <option value="Philippines">Philippines</option>
@@ -149,18 +147,6 @@ title: "Upcoming Schedule"
 ## December 2026
 
 ```{=html}
-<div class="day-section"><h3>Wednesday, December 16</h3>
-<table class="table table-sm table-hover">
-<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
-<tbody>
-<tr class="game-row" data-home="Inter" data-away="Arsenal">
-  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>Inter</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN+</a>, <a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
-</tr>
-<tr class="game-row" data-home="OH Leuven" data-away="Chelsea">
-  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>OH Leuven</td><td class=away>Chelsea</td><td class="time-cell" data-announced="2026-12-16T20:00:00Z"><strong>3:00 PM ET</strong></td><td><a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN+</a>, <a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
-</tr>
-</tbody></table>
-</div>
 <div class="day-section"><h3>Saturday, December 19</h3>
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
