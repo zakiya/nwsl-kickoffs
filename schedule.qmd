@@ -109,6 +109,7 @@ title: "Upcoming Schedule"
     <option value="Northern Ireland">Northern Ireland</option>
     <option value="Norway">Norway</option>
     <option value="Orlando">Orlando</option>
+    <option value="PSG">PSG</option>
     <option value="Panama">Panama</option>
     <option value="Philippines">Philippines</option>
     <option value="Poland">Poland</option>
@@ -256,6 +257,15 @@ title: "Upcoming Schedule"
 ## February 2027
 
 ```{=html}
+<div class="day-section"><h3>Thursday, February 4</h3>
+<table class="table table-sm table-hover">
+<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
+<tbody>
+<tr class="game-row" data-home="PSG" data-away="Arsenal">
+  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>PSG</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2027-02-04T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
+</tr>
+</tbody></table>
+</div>
 <div class="day-section"><h3>Sunday, February 7</h3>
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
@@ -272,6 +282,9 @@ title: "Upcoming Schedule"
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
+<tr class="game-row" data-home="Arsenal" data-away="PSG">
+  <td class=competition><span class="badge bg-orange">UWCL</span></td><td class=spacer></td><td class=home>Arsenal</td><td class=away>PSG</td><td class="time-cell" data-announced="2027-02-11T20:00:00Z"><strong>3:00 PM ET</strong></td><td>TBD</td>
+</tr>
 <tr class="game-row" data-home="Angel City" data-away="Washington">
   <td class=competition><span class="badge bg-purple">NWSL</span></td><td class=spacer></td><td class=home>Angel City</td><td class=away>Washington</td><td class="time-cell" data-announced="2027-02-12T03:00:00Z"><strong>10:00 PM ET</strong></td><td><a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN2</a>, <a href="https://plus.espn.com/" target="_blank" rel="noopener">ESPN Deportes</a></td>
 </tr>
