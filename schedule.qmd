@@ -7,7 +7,6 @@ title: "Upcoming Schedule"
 ```{=html}
 <div class="d-flex flex-wrap gap-1 align-items-center mb-3 d-md-none">
   <span class="text-muted small fw-semibold me-1">Jump to:</span>
-  <a href="#december-2026" class="btn btn-sm btn-outline-secondary">December 2026</a>
   <a href="#january-2027" class="btn btn-sm btn-outline-secondary">January 2027</a>
   <a href="#february-2027" class="btn btn-sm btn-outline-secondary">February 2027</a>
   <a href="#march-2027" class="btn btn-sm btn-outline-secondary">March 2027</a>
@@ -143,20 +142,6 @@ title: "Upcoming Schedule"
   </select>
 </div>
 <p id="no-results" style="display:none" class="text-muted">No games found for this team.</p>
-```
-
-## December 2026
-
-```{=html}
-<div class="day-section"><h3>Sunday, December 20</h3>
-<table class="table table-sm table-hover">
-<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
-<tbody>
-<tr class="game-row" data-home="Charlton" data-away="Arsenal">
-  <td class=competition><span class="badge bg-blue">WSL</span></td><td class=spacer></td><td class=home>Charlton</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2026-12-20T12:00:00Z"><strong>7:00 AM ET</strong></td><td><a href="https://www.paramountplus.com/" target="_blank" rel="noopener">Paramount+</a></td>
-</tr>
-</tbody></table>
-</div>
 ```
 
 ## January 2027
