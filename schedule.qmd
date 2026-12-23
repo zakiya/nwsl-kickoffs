@@ -168,15 +168,21 @@ title: "Upcoming Schedule"
 </tr>
 </tbody></table>
 </div>
+<div class="day-section"><h3>Friday, January 15</h3>
+<table class="table table-sm table-hover">
+<thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
+<tbody>
+<tr class="game-row" data-home="Southampton" data-away="Arsenal">
+  <td class=competition><span class="badge bg-red">FA Cup</span></td><td class=spacer></td><td class=home>Southampton</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2027-01-15T19:30:00Z"><strong>2:30 PM ET</strong></td><td>TBD</td>
+</tr>
+</tbody></table>
+</div>
 <div class="day-section"><h3>Sunday, January 17</h3>
 <table class="table table-sm table-hover">
 <thead><tr><th>Competition</th><th></th><th>Home</th><th>Away</th><th>Announced/Approx. Kickoff Time</th><th>Stream</th></tr></thead>
 <tbody>
 <tr class="game-row" data-home="Chelsea" data-away="West Ham">
-  <td class=competition><span class="badge bg-red">FA Cup</span></td><td class=spacer></td><td class=home>Chelsea</td><td class=away>West Ham</td><td class="time-cell" data-announced="2027-01-17T13:00:00Z"><strong>8:00 AM ET</strong></td><td>TBD</td>
-</tr>
-<tr class="game-row" data-home="Southampton" data-away="Arsenal">
-  <td class=competition><span class="badge bg-red">FA Cup</span></td><td class=spacer></td><td class=home>Southampton</td><td class=away>Arsenal</td><td class="time-cell" data-announced="2027-01-17T13:00:00Z"><strong>8:00 AM ET</strong></td><td>TBD</td>
+  <td class=competition><span class="badge bg-red">FA Cup</span></td><td class=spacer></td><td class=home>Chelsea</td><td class=away>West Ham</td><td class="time-cell" data-announced="2027-01-17T16:00:00Z"><strong>11:00 AM ET</strong></td><td>TBD</td>
 </tr>
 </tbody></table>
 </div>
