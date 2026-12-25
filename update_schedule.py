@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Schedule updater for the NWSL, WAFCON, the Arsenal/Chelsea women's fixtures
-in the WSL, UWCL, and the English domestic cups, and women's international
+in the WSL, UWCL, and the English domestic cups, Tigres Femenil in Liga MX
+Femenil, and women's international
 football (friendlies, World Cup, Olympics, and continental championships).
 - index.qmd: current week's games (next DAYS_AHEAD days), markdown tables
 - schedule.qmd: rolling MONTHS_AHEAD window, HTML tables with team filter
@@ -30,6 +31,9 @@ MONTHS_AHEAD: int = 12
 # feeds in ESPN_SOURCES that carry a team filter (the English/European ones).
 TRACKED_CLUBS: frozenset[str] = frozenset({"Arsenal", "Chelsea"})
 
+# Liga MX Femenil clubs followed individually (ESPN display names).
+TRACKED_MX_CLUBS: frozenset[str] = frozenset({"Tigres UANL"})
+
 STREAM_LINKS: dict[str, str] = {
     "CBSSN":           "[CBS Sports Network](https://www.paramountplus.com/)",
     "CBS":             "[CBS](https://www.paramountplus.com/)",
@@ -54,6 +58,7 @@ COMPETITIONS: dict[str, dict[str, str]] = {
     "UWCL":          {"label": "UWCL",          "class": "bg-orange"},
     "FA Cup":        {"label": "FA Cup",        "class": "bg-red"},
     "League Cup":    {"label": "League Cup",    "class": "bg-teal"},
+    "Liga MX":       {"label": "Liga MX",       "class": "bg-yellow"},
     # International (national team) competitions
     "Friendly":      {"label": "Friendly",      "class": "bg-success"},
     "World Cup":     {"label": "World Cup",     "class": "bg-warning"},
@@ -115,6 +120,8 @@ SHORT_NAMES: dict[str, str] = {
     "London City Lionesses":  "London City",
     "Paris Saint-Germain":    "PSG",
     "Internazionale":         "Inter",
+    # Mexican clubs
+    "Tigres UANL":            "Tigres",
 }
 
 # ── END CONFIGURE ─────────────────────────────────────────────────────────────
@@ -130,6 +137,7 @@ ESPN_SOURCES: list[tuple[str, str, frozenset[str] | None]] = [
     ("UWCL",          "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.wchampions/scoreboard",  TRACKED_CLUBS),
     ("FA Cup",        "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.fa/scoreboard",         TRACKED_CLUBS),
     ("League Cup",    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.league_cup/scoreboard", TRACKED_CLUBS),
+    ("Liga MX",       "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.w.1/scoreboard",          TRACKED_MX_CLUBS),
     # International women's football — every nation, no team filter.
     ("Friendly",      "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly.w/scoreboard",              None),
     ("World Cup",     "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard",                     None),
